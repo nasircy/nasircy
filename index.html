@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#3d6b1f" />
+    <title>Nasir Lin | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                50: '#eef3e8',
+                100: '#d8e4c8',
+                200: '#b5cc94',
+                300: '#8aab62',
+                400: '#5a8534',
+                500: '#3d6b1f',
+                600: '#315718',
+                700: '#264412',
+                800: '#1c3310',
+                900: '#142409',
+                950: '#0c1606',
+              },
+              fcu: {
+                primary: '#3d6b1f',
+                secondary: '#5a8534',
+                accent: '#006b93',
+                cream: '#E8E8E8',
+                paper: '#f7f6f3',
+                warm: '#D5D3CD',
+                ink: '#2c2825',
+                muted: '#6b6560',
+                line: '#ddd9d2',
+              },
+            },
+            fontFamily: {
+              sans: ['"Noto Serif TC"', '"Source Han Serif TC"', '"Source Han Serif"', 'serif'],
+              serif: ['"Noto Serif TC"', '"Source Han Serif TC"', '"Source Han Serif"', 'serif'],
+            },
+            animation: {
+              'blob': 'blob 14s infinite',
+              'fade-up': 'fadeUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+              'marquee': 'marquee 40s linear infinite',
+              'marquee-reverse': 'marquee 40s linear infinite reverse',
+              'marquee-loop': 'marqueeLoop 45s linear infinite',
+            },
+            keyframes: {
+              blob: {
+                '0%': { transform: 'translate(0px, 0px) scale(1)', opacity: 0.15 },
+                '33%': { transform: 'translate(20px, -30px) scale(1.05)', opacity: 0.1 },
+                '66%': { transform: 'translate(-15px, 15px) scale(0.98)', opacity: 0.12 },
+                '100%': { transform: 'translate(0px, 0px) scale(1)', opacity: 0.15 },
+              },
+              fadeUp: {
+                '0%': { opacity: 0, transform: 'translateY(24px)', filter: 'blur(6px)' },
+                '100%': { opacity: 1, transform: 'translateY(0)', filter: 'blur(0px)' },
+              },
+              marquee: {
+                '0%': { transform: 'translateX(0%)' },
+                '100%': { transform: 'translateX(-100%)' },
+              },
+              marqueeLoop: {
+                '0%': { transform: 'translateX(0%)' },
+                '100%': { transform: 'translateX(-50%)' },
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700&display=swap');
+      
+      html,
+      body,
+      #root {
+        font-family: 'Noto Serif TC', 'Source Han Serif TC', 'Source Han Serif', serif;
+      }
+
+      body {
+        background-color: #f7f6f3;
+        color: #2c2825;
+        overflow-x: hidden;
+      }
+
+      .section-cream {
+        background-color: #E8E8E8;
+      }
+
+      .section-paper {
+        background-color: #f7f6f3;
+      }
+
+      .story-border {
+        border-left: 3px solid #3d6b1f;
+      }
+
+      .section-label {
+        color: #315718;
+        letter-spacing: 0.18em;
+        font-size: 0.75rem;
+        font-weight: 700;
+        text-transform: uppercase;
+      }
+
+      .glass-panel {
+        background: rgba(255, 255, 255, 0.72);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(213, 211, 205, 0.9);
+        box-shadow: 0 4px 24px rgba(44, 40, 37, 0.06);
+      }
+      
+      .glass-card-hover {
+        transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.45s ease, border-color 0.45s ease;
+      }
+      .glass-card-hover:hover {
+        transform: translateY(-4px);
+        background: rgba(255, 255, 255, 0.92);
+        border-color: rgba(61, 107, 31, 0.28);
+        box-shadow: 0 16px 40px rgba(44, 40, 37, 0.1);
+      }
+
+      .marquee-mask {
+        mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+        -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+      }
+
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #E8E8E8;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #5a8534;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #3d6b1f;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.564.0",
+    "react-router-dom": "https://esm.sh/react-router-dom@6.22.3?deps=react@19.2.4,react-dom@19.2.4",
+    "react-dom": "https://esm.sh/react-dom@^19.2.4"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="font-serif antialiased">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
