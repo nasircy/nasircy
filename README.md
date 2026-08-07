@@ -1,9 +1,5 @@
 # <div align="center">Hi, I'm Nasir Lin</div>
 
-<div align="center">
-  <b>Developer</b>
-</div>
-
 ## About Me
 
 Hi! I'm **Nasir**, currently majoring in Information Management at the **National Taipei University of Business (NTUB)**.
