@@ -43,55 +43,6 @@
 ![Adobe Pr](https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white)
 
 
-## 專業證照
-
-### Information Security & AI
-* Cisco Certified Support Technician Cybersecurity 思科國際認證
-* Microsoft Certified: Azure AI Fundamentals (AI-900) 國際原廠認證
-* GLAD Artificial Intelligence Literacy 國際認證
-* GLAD Artificial Intelligence Technology and Applications
-
-### Systems, Network & Cloud
-* TQC 專業 Linux 系統管理工程師認證
-* TQC 專業 Linux 網路管理工程師認證
-* TQC Linux 系統管理 - 專業級
-* TQC Linux 網路管理 - 專業級
-* TQC 雲端服務商務人員認證
-* TQC 雲端技術及網路服務 - 專業級
-* TQC 專業行動裝置應用工程師認證
-* TQC 行動裝置應用 - 專業級
-* TQC 行動商務人員認證
-* TQC 基礎商務人員認證
-* MOCC Information Technology (ICT) 資訊技術認證
-
-### Programming & Design
-* ITS Python 國際認證
-* TQC+ 網頁程式設計 (HTML5) - 專業級
-* Adobe Certified Professional Visual Design Using Photoshop
-* Adobe Certified Professional Digital Video Using Premiere Pro
-* Adobe Certified Professional in Video Design
-* Microsoft Office Specialist (MOS) PowerPoint 2016
-* TQC PowerPoint 2016 進階級
-* GLAD Business Application Professionals - Word
-* GLAD Business Application Professionals - PowerPoint
-* MOCC App Inventor 程式開發認證
-
-### National Licenses & Others
-* 中華民國乙級電腦軟體應用國家技術士
-* 中華民國丙級電腦軟體應用國家技術士
-* 中華民國丙級電腦硬體裝修國家技術士
-* 交通部民用航空局 遙控無人機普通操作證
-* 美國聯邦航空總署 (FAA) TRUST 休閒無人機安全認證
-* NCC 業餘無線電人員執照
-* GLAD 資訊類專業英文詞彙 (ICT) 專家級
-* GEPT 全民英檢 初級
-
-<br>
-
----
-
-<br>
-
 # <div align="center">Hi, I'm Nasir Lin</div>
 
 <div align="center">
@@ -130,44 +81,6 @@ Beyond my studies, I am a passionate developer dedicated to transforming repetit
 ![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
 ![Adobe Ps](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
 ![Adobe Pr](https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white)
-
-
-## Professional Certifications
-
-### Information Security & AI
-* **Cisco** Certified Support Technician Cybersecurity
-* **Microsoft** Certified: Azure AI Fundamentals (AI-900)
-* GLAD Artificial Intelligence Literacy
-* GLAD Artificial Intelligence Technology and Applications
-
-### Systems, Network & Cloud
-* TQC Linux System Administration - Professional Level
-* TQC Linux Network Management - Professional Level
-* TQC Cloud Service Business Personnel
-* TQC Cloud Technology & Network Services - Professional Level
-* TQC Mobile Device Application Engineer
-* TQC Mobile Commerce Personnel
-* MOCC Information Technology (ICT) Certification
-
-### Programming & Design
-* ITS Python International Certification
-* TQC+ Web Programming (HTML5) - Professional Level
-* **Adobe Certified Professional**: Visual Design Using Photoshop
-* **Adobe Certified Professional**: Digital Video Using Premiere Pro
-* **Adobe Certified Professional**: Video Design
-* **Microsoft Office Specialist (MOS)** PowerPoint 2016
-* TQC PowerPoint 2016 - Advanced Level
-* GLAD Business Application Professionals - Word & PowerPoint
-* MOCC App Inventor Programming Certification
-
-### Licenses & Others
-* Level B Technician for Computer Software Application (National)
-* Level C Technician for Computer Software Application (National)
-* Level C Technician for Computer Hardware Decoration (National)
-* CAA Remote Drone Operation Certificate (General)
-* FAA TRUST (The Recreational UAS Safety Test)
-* NCC Amateur Radio Operator License
-* GEPT (General English Proficiency Test) - Elementary
 
 ---
 
