@@ -303,7 +303,7 @@
           try {
             if (navigator.webdriver === true) return true;
             var ua = navigator.userAgent.toLowerCase();
-            return /headless|phantomjs|puppeteer|playwright|selenium|lighthouse/i.test(ua);
+            return /headless|phantomjs|puppeteer|playwright|selenium|lighthouse|archive\.org_bot|ia_archiver|wayback|heritrix/i.test(ua);
           } catch (e) {
             return false;
           }
@@ -331,8 +331,9 @@
           cleanup();
         }
 
-        /* Fallback for non-interacting real users (e.g. screen readers) */
-        fallbackTimer = setTimeout(reveal, 3500);
+        /* Fallback for non-interacting real users (e.g. screen readers).
+           Long enough to outlast impatient crawlers' render passes. */
+        fallbackTimer = setTimeout(reveal, 8000);
 
         var events = ['mousemove', 'pointerdown', 'keydown', 'wheel', 'touchstart', 'scroll', 'click'];
         for (var i = 0; i < events.length; i++) {

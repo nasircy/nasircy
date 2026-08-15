@@ -70,11 +70,13 @@ User-agent: img2dataset
 Disallow: /
 
 # --- Web archives & link checkers: BLOCKED ---
+# Note: since 2017 the Internet Archive treats robots.txt as advisory;
+# user-initiated "Save Page Now" fetches may use different user agents.
+# The interaction-gated black shield is the content-level defense.
 User-agent: ia_archiver
 User-agent: archive.org_bot
-Disallow: /
-
 User-agent: archive.org_bot (Mozilla)
+User-agent: ichiro
 Disallow: /
 
 # --- High-volume SEO / aggregator scrapers: BLOCKED ---
