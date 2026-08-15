@@ -8,6 +8,7 @@ build/
 __pycache__/
 .env
 .wrangler/
+.omo/
 Old-Docker/
 小羊公司Music/
 db-backup.sql
