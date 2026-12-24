@@ -1,3 +1,5 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Hi, I&#x27;m Nasir Lin"></picture>
+
 # <div align="center">Hi, I'm Nasir Lin</div>
 
 ## About Me
@@ -9,29 +11,38 @@ Beyond my studies, I am a passionate developer dedicated to transforming repetit
 ## Skills
 
 ### Languages & Scripting
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![GAS](https://img.shields.io/badge/Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white)
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-python-dark.svg"><img src="assets/skill-python-light.svg" width="126" alt="Python"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-html5-dark.svg"><img src="assets/skill-html5-light.svg" width="126" alt="HTML5"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-css3-dark.svg"><img src="assets/skill-css3-light.svg" width="126" alt="CSS3"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-apps-script-dark.svg"><img src="assets/skill-apps-script-light.svg" width="126" alt="Apps Script"></picture>
 
 ### Database & Backend
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-firebase-dark.svg"><img src="assets/skill-firebase-light.svg" width="126" alt="Firebase"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-mongodb-dark.svg"><img src="assets/skill-mongodb-light.svg" width="126" alt="MongoDB"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-redis-dark.svg"><img src="assets/skill-redis-light.svg" width="126" alt="Redis"></picture>
 
 ### System & Cloud Deployment
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-linux-dark.svg"><img src="assets/skill-linux-light.svg" width="126" alt="Linux"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-git-dark.svg"><img src="assets/skill-git-light.svg" width="126" alt="Git"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-render-dark.svg"><img src="assets/skill-render-light.svg" width="126" alt="Render"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-cloudflare-dark.svg"><img src="assets/skill-cloudflare-light.svg" width="126" alt="Cloudflare"></picture>
 
 ### Design & Office Productivity
-![Microsoft Word](https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoft-word&logoColor=white)
-![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Microsoft PowerPoint](https://img.shields.io/badge/Microsoft_PowerPoint-B7472A?style=for-the-badge&logo=microsoft-powerpoint&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
-![Adobe Ps](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![Adobe Pr](https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white)
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-microsoft-word-dark.svg"><img src="assets/skill-microsoft-word-light.svg" width="126" alt="Microsoft Word"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-microsoft-excel-dark.svg"><img src="assets/skill-microsoft-excel-light.svg" width="126" alt="Microsoft Excel"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-microsoft-powerpoint-dark.svg"><img src="assets/skill-microsoft-powerpoint-light.svg" width="126" alt="Microsoft PowerPoint"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-google-sheets-dark.svg"><img src="assets/skill-google-sheets-light.svg" width="126" alt="Google Sheets"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-photoshop-dark.svg"><img src="assets/skill-photoshop-light.svg" width="126" alt="Photoshop"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-premiere-pro-dark.svg"><img src="assets/skill-premiere-pro-light.svg" width="126" alt="Premiere Pro"></picture>
+
+<a href="https://github.com/nasircy/CastLightO2O"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/castlighto2o-dark.svg"><img src="assets/castlighto2o-light.svg" width="400" alt="CastLightO2O: 人資系統｜影視媒合系統｜人力招攬系統｜此爲國立臺北商業大學物件導向設計課程及世新大學互動程式設計課程進行結合，共同完成之作品專題！ This is a joint project created by students from NTUB and SHU, bringing together the worlds of Object-Oriented Design and Interactive Programming."></picture></a>
+<a href="https://github.com/nasircy/whattoeatsheep"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/whattoeatsheep-dark.svg"><img src="assets/whattoeatsheep-light.svg" width="400" alt="whattoeatsheep: 這是一個由北商大學生獨立完成的一個LINE BOT 專案，目的是為了解決許多人對於午餐要吃什麼而困惑的問題 A solo project by an NTUB student: a LINE Bot built to end the daily struggle of choosing where to eat for lunch."></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="100%" alt="Contribution activity over the last year"></picture>
 
 ---
 
